@@ -41,6 +41,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [git-mq](https://github.com/stefanpenner/git-mq) - Local pull requests, stacked worktrees and a merge queue kept in Git refs, designed for coding agents.
 - [git-runway](https://github.com/rokartur/git-runway) - Local merge queue for parallel coding agents that verifies branches in batches on warm worktrees and lands only passing work, a Rust reimplementation of git-mq's ideas.
 - [jjq](https://github.com/paulsmith/jjq) - Lightweight local merge queue for Jujutsu that queues revisions and lands them on trunk after checks pass.
+- [mergetrain](https://github.com/yongjip/mergetrain) - Local merge queue for parallel LLM agents in Git worktrees that tests combined changes before they land.
 - [o8](https://github.com/o8-run/o8) - Review and merge layer for coding agents that sends changes back until they pass review and then merges them.
 - [Piper](https://github.com/joelhooks/piper) - Merge-train landing service for swarms of agents that lands pull requests one at a time and investigates failed checks.
 - [Plyline](https://github.com/plyline-flow/Plyline) - Git-only workflow for parallel AI coding agents in which branches merge one at a time as their checks pass.
