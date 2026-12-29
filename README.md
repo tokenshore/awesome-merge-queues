@@ -25,6 +25,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [Kodiak](https://github.com/chdsbd/kodiak) - GitHub App that keeps pull requests up to date with their base branch and merges them automatically when they are ready.
 - [Marge-bot](https://github.com/smarkets/marge-bot) - Merge bot for GitLab that rebases each approved merge request, waits for its pipeline and merges it.
 - [MergeLoop](https://github.com/agent-labs-dev/mergeloop) - Label-driven merge queue for GitHub that rebases pull requests, waits for required checks and can resolve rebase conflicts with an agent.
+- [MergeRamp](https://www.mergeramp.com/docs/concepts) - GitHub App that queues pull requests with auto-merge turned on, updates each one with the latest base branch and waits for its required checks before GitHub merges it.
 - [SubmitQueue](https://github.com/uber/submitqueue) - Uber's speculative merge queue that rebases and validates several changes in parallel to keep a large monorepo's trunk green.
 
 ## CI systems with gating
